@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
+import { Analytics } from '@vercel/analytics/react'
 import Home from './pages/Home'
 import Directory from './pages/Directory'
 import DocumentDetail from './pages/DocumentDetail'
@@ -90,6 +91,7 @@ export default function App() {
           />
         </Routes>
       </AnimatePresence>
+      <Analytics />
     </>
   )
 }
